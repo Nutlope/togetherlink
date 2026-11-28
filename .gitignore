@@ -166,3 +166,7 @@ research/*
 /docs/research
 /.beta-dist
 /docs/onboarding
+
+# Rust build artifacts
+/target/
+

@@ -1,0 +1,4 @@
+[submodule "vendor/together-skills"]
+	path = vendor/together-skills
+	url = https://github.com/togethercomputer/skills.git
+	branch = main
